@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Env
+.env
+*.env
+!.env.example
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Alembic
+backend/alembic/versions/__pycache__/
+
+# Node (frontend, later)
+node_modules/
+dist/
+build/
